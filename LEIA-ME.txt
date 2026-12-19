@@ -1,0 +1,12 @@
+JOGO DO PINGO - PESCARIA 5 FASES
+
+Como jogar: de dois cliques no arquivo index.html (abre no navegador, sem internet).
+Como editar: abra o index.html no Bloco de Notas ou no VS Code, mude, salve e atualize a pagina no navegador (F5).
+
+Onde mexer:
+- LV  : dificuldade de cada fase (metas, buracos, focas, ursos, chefao)
+- TH  : cores e clima de cada fase
+- step: notas das musicas
+- dadMsgs: falas do pai
+
+A pasta js/ tem a biblioteca 3D (three.js r128). Nao apague.
